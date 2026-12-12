@@ -1,0 +1,4 @@
+trips/
+station_daily_counts.csv
+.DS_Store
+__pycache__/
